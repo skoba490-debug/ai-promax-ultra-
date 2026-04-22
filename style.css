@@ -1,0 +1,11 @@
+body{margin:0;background:#000;color:#fff;font-family:-apple-system} #chat{height:80vh;overflow:auto;padding:10px} .msg{padding:14px;margin:8px;border-radius:20px;animation:fade .3s} .user{background:#6366f1;margin-left:auto} .ai{background:#222}
+
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+.mic-wrap{ position:fixed; bottom:20px; width:100%; text-align:center; }
+
+#mic{ font-size:28px; padding:18px; border-radius:50%; border:none; background:#ec4899; box-shadow:0 0 20px #ec4899; }
+
+#wave{ height:30px; margin-bottom:8px; font-size:18px; animation:pulse 1s infinite; }
+
+@keyframes pulse{ 0%{opacity:0.3} 50%{opacity:1} 100%{opacity:0.3} }
